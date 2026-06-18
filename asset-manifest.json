@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/brain-habits-reference/static/css/main.930d60b8.css",
+    "main.js": "/brain-habits-reference/static/js/main.b27b2e30.js",
+    "index.html": "/brain-habits-reference/index.html",
+    "main.930d60b8.css.map": "/brain-habits-reference/static/css/main.930d60b8.css.map",
+    "main.b27b2e30.js.map": "/brain-habits-reference/static/js/main.b27b2e30.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.930d60b8.css",
+    "static/js/main.b27b2e30.js"
+  ]
+}
